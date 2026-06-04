@@ -1,0 +1,17 @@
+test,feature,shapley_value
+same_clothes_A_to_B,appearance,-0.0006974264979362488
+same_clothes_A_to_B,geometry,0.004951276816427708
+same_clothes_A_to_B,local_upper,-0.0019365018233656883
+same_clothes_A_to_B,local_lower,-0.012093783356249332
+same_clothes_B_to_A,appearance,0.00031928441603668034
+same_clothes_B_to_A,geometry,0.003056310350075364
+same_clothes_B_to_A,local_upper,0.002780572511255741
+same_clothes_B_to_A,local_lower,-0.013536845333874226
+clothes_change_C_to_AB,appearance,-0.010724347084760666
+clothes_change_C_to_AB,geometry,0.011503908783197403
+clothes_change_C_to_AB,local_upper,-0.021440107375383377
+clothes_change_C_to_AB,local_lower,-0.012730485759675503
+clothes_change_AB_to_C,appearance,-0.014738320372998714
+clothes_change_AB_to_C,geometry,0.015311862342059612
+clothes_change_AB_to_C,local_upper,-0.024257082492113113
+clothes_change_AB_to_C,local_lower,-0.01872280240058899

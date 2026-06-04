@@ -1,0 +1,41 @@
+project:
+  name: Shapley-ReID-PRCC
+  seed: 42
+dataset:
+  name: prcc
+  root: ./data/PRCC
+  use_csv: true
+  image_root: .
+  all_annotations_csv: annotations.csv
+  path_col: path
+  pid_col: pid
+  camid_col: camid
+  split_col: split
+  query_split: query
+  gallery_split: gallery
+  train_split: train
+model:
+  backbone: resnet50
+  pretrained: true
+  embedding_dim: 512
+  image_height: 256
+  image_width: 128
+  batch_size: 64
+  num_workers: 2
+features:
+  names: [appearance, geometry, local_upper, local_lower]
+weighted_fusion:
+  appearance: 0.50
+  geometry: 0.15
+  local_upper: 0.20
+  local_lower: 0.15
+shapley:
+  value_function: similarity_margin
+  exact: true
+  max_gallery_negatives: 20
+  fusion_mode: residual
+  alpha: 0.30
+  temperature: 0.05
+evaluation:
+  topk: [1, 5, 10]
+  output_csv: ./results/prcc_metrics.csv

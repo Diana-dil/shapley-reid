@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# PyCharm / IDE
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dataset and large local files
+data/
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# Model checkpoints / weights
+*.pth
+*.pt
+*.ckpt
+*.onnx
+checkpoints/
+weights/
+
+# Cache
+.cache/
+*.log
+
+# Temporary outputs
+tmp/
+temp/
+
+# Keep results CSV and graphs if they are small
+# If you want to exclude all generated results, uncomment:
+# results/
